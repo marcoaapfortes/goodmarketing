@@ -1,0 +1,14 @@
+.gitattributes
+  h_e8d8b35dec1515 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4e17ffd24f769e8d4cec2548c05ba3a8b3b1bc03",
+  "prompts": {},
+  "humans": {
+    "h_e8d8b35dec1515": {
+      "author": "Marco Fortes <marcoaapfortes@gmail.com>"
+    }
+  }
+}
